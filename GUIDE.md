@@ -79,7 +79,7 @@ The app automatically converts the drum charts, generates any missing Easy/Mediu
 *Always test your song in-game first to confirm sync and playability!*
 
 1. Open the **Output Library** tab, select your song, and click **`Open Folder`**.
-2. Go to [mod.io/g/drumbeats-vr](https://mod.io/g/drumbeats-vr) and click **Add Mod**.
+2. Go to [mod.io/g/drumbeats-vr](https://mod.io/g/drumbeats-vr) and click **Add Song**.
 3. Paste the fields straight from the Inspector:
    - **Name:** Click **`Copy Name`** → paste
    - **Summary:** Click **`Copy Summary`** → paste
