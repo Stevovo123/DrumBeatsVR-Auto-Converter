@@ -1,0 +1,27 @@
+# Python bytecode, test caches, & PyInstaller builds
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+build/
+dist/
+
+# User song folders, converted outputs, and local settings
+input/
+output/
+archive/
+gui_settings.json
+
+# Local third-party apps & copyrighted sample songs
+Apps/
+Sample/
+*.dbvr
+*.zip
+*.rb3con
+*.con
+*.ogg
+*.opus
+*.wav
+*.mp3
+*.flac
