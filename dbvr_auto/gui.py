@@ -3097,5 +3097,5 @@ def launch_gui() -> None:
     app.setFont(font)
 
     win = DrumBeatsGUI()
-    win.show()
+    win.showMaximized()
     app.exec()
