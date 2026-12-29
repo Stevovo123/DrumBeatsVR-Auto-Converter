@@ -30,7 +30,13 @@ Convert drum charts from **Chorus Encore** and **RhythmVerse** into ready-to-pla
 ## Step 1: Download Drum Songs in Chart Manager
 
 1. Open **Chart Manager → Settings** and select the same **`input`** folder (for example, `C:\DrumBeatsVR_Converter\input`) you did previously.
+
+![Chart Manager Settings with Songs folder set to C:\DrumBeatsVR_Converter\input](docs/screenshots/chart_manager_01_settings.jpg)
+
 2. Open **Chart Manager → Search** and turn on the **Drums** filter.
+
+![Chart Manager Search with the Drums filter selected](docs/screenshots/chart_manager_02_search_drums.jpg)
+
 3. Click **Play** on any album cover to preview the song, then click **Download** *(or paste a public **Spotify playlist** link to grab a whole setlist at once)*.
 4. Chart Manager automatically extracts `.zip` and converts Rock Band `.rb3con` files straight into your converter's `input` folder.
 
